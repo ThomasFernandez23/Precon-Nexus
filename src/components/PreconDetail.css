@@ -1,0 +1,296 @@
+.precon-detail {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.header-info {
+  flex: 1;
+}
+
+.header-info h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  color: var(--neon-green);
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+  margin-bottom: 0.5rem;
+}
+
+.commander-name {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.budget-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.budget-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.budget-stat .label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 0.1rem;
+  font-weight: 600;
+}
+
+.budget-stat .value {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  color: var(--neon-green);
+  font-weight: 700;
+}
+
+.budget-stat .value.remaining {
+  color: var(--neon-blue);
+}
+
+.budget-stat .value.planned {
+  color: var(--neon-pink);
+}
+
+.budget-input {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--darker-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--neon-green);
+  padding: 0.25rem 0.5rem;
+  width: 120px;
+  transition: all 0.3s ease;
+}
+
+.budget-input:focus {
+  outline: none;
+  border-color: var(--neon-green);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.tab {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  margin-bottom: -2px;
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.tab.active {
+  color: var(--neon-green);
+  border-bottom-color: var(--neon-green);
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.tab-content {
+  min-height: 400px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  color: var(--text-primary);
+}
+
+.upgrades-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.completed-swap {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.completed-swap:hover {
+  border-color: var(--neon-green);
+  box-shadow: 0 5px 20px rgba(0, 255, 136, 0.1);
+}
+
+.swap-cards {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.swap-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.swap-card img {
+  width: 100%;
+  max-width: 150px;
+  border-radius: 8px;
+  border: 2px solid var(--border);
+}
+
+.swap-card .card-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.swap-arrow {
+  font-size: 2rem;
+  color: var(--neon-green);
+  font-weight: bold;
+}
+
+.swap-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  min-width: 150px;
+}
+
+.swap-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.swap-price {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--neon-green);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.swap-notes {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.btn-small {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+}
+
+.notes-section {
+  max-width: 800px;
+}
+
+.notes-section h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.notes-textarea {
+  width: 100%;
+  padding: 1rem;
+  background: var(--darker-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+.notes-textarea:focus {
+  outline: none;
+  border-color: var(--neon-green);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+@media (max-width: 968px) {
+  .detail-header {
+    flex-direction: column;
+  }
+  
+  .budget-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .tabs {
+    overflow-x: auto;
+  }
+  
+  .completed-swap {
+    flex-direction: column;
+  }
+  
+  .swap-info {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .swap-cards {
+    flex-direction: column;
+  }
+  
+  .swap-arrow {
+    transform: rotate(90deg);
+  }
+}

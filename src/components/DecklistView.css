@@ -1,0 +1,220 @@
+.decklist-view {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.decklist-help {
+  background: var(--darker-bg);
+  border-left: 3px solid var(--neon-blue);
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 4px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.decklist-help strong {
+  color: var(--neon-blue);
+}
+
+.decklist-category {
+  margin-bottom: 2.5rem;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.category-icon {
+  font-size: 1.5rem;
+}
+
+.category-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  color: var(--neon-green);
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+  margin: 0;
+}
+
+.category-count {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.category-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.decklist-card-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.decklist-card-item:hover {
+  transform: translateY(-5px);
+}
+
+.card-image-container {
+  position: relative;
+  width: 100%;
+}
+
+.card-image-container img {
+  width: 100%;
+  border-radius: 6px;
+  border: 2px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.decklist-card-item:hover .card-image-container img {
+  border-color: var(--neon-green);
+  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.3);
+}
+
+.card-count-badge {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: var(--neon-green);
+  color: var(--darker-bg);
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.card-name-small {
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  text-align: center;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.sideboard-section {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--neon-pink);
+}
+
+.sideboard-section .category-title {
+  color: var(--neon-pink);
+  text-shadow: 0 0 10px rgba(255, 0, 85, 0.5);
+}
+
+.sideboard-section .card-image-container img {
+  opacity: 0.8;
+  border-color: var(--neon-pink);
+}
+
+.sideboard-section .decklist-card-item:hover .card-image-container img {
+  opacity: 1;
+  border-color: var(--neon-pink);
+  box-shadow: 0 4px 15px rgba(255, 0, 85, 0.3);
+}
+
+.sideboard-section .card-count-badge {
+  background: var(--neon-pink);
+}
+
+/* Commander special styling */
+.decklist-category:first-child .category-title {
+  color: var(--neon-blue);
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.decklist-category:first-child .card-image-container img {
+  border-color: var(--neon-blue);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.decklist-category:first-child .decklist-card-item:hover .card-image-container img {
+  border-color: var(--neon-blue);
+  box-shadow: 0 4px 20px rgba(0, 212, 255, 0.5);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.context-menu {
+  background: var(--card-bg);
+  border: 2px solid var(--neon-green);
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+  padding: 0.5rem;
+  z-index: 1000;
+  min-width: 200px;
+  animation: contextMenuFadeIn 0.2s ease-out;
+}
+
+@keyframes contextMenuFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.context-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.context-menu-item:hover {
+  background: var(--darker-bg);
+  color: var(--neon-green);
+}
+
+.context-menu-item.danger:hover {
+  background: var(--neon-pink);
+  color: var(--darker-bg);
+}
+
+.decklist-card-item {
+  cursor: context-menu;
+}
+
+@media (max-width: 768px) {
+  .category-cards {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 0.75rem;
+  }
+  
+  .category-header {
+    flex-wrap: wrap;
+  }
+}
